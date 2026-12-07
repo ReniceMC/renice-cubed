@@ -1,13 +1,13 @@
 name = "Just Enough Serverless Recipes"
-filename = "JustEnoughServerlessRecipes-fabric-26.3-0.1.0.0.jar"
+filename = "JustEnoughServerlessRecipes-fabric-26.3-0.1.1.0.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/MKwHPQ55/versions/wiDUa0of/JustEnoughServerlessRecipes-fabric-26.3-0.1.0.0.jar"
+url = "https://cdn.modrinth.com/data/MKwHPQ55/versions/zAGHmf5D/JustEnoughServerlessRecipes-fabric-26.3-0.1.1.0.jar"
 hash-format = "sha512"
-hash = "e3d734454ed4f3a64046f9e68a8784a28de02b753cbc1fcee7d15cc899922ce67579f3b634c54d8fe4af082c56594a9a19ee458d7fa80e9b9d24e7c4efc634ba"
+hash = "7c72a80b91487894c3346c2b98b84d668b58f18f0eef23a3009accbe1246dc7fe4f0840d6812974368770cd5901a9ae4b68fa3947bf63d4dfd9c6a42644d61ed"
 
 [update]
 [update.modrinth]
 mod-id = "MKwHPQ55"
-version = "wiDUa0of"
+version = "zAGHmf5D"

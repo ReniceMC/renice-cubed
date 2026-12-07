@@ -1,13 +1,13 @@
 name = "Just Enough Serverless Recipes"
-filename = "JustEnoughServerlessRecipes-fabric-26.3-0.1.0.0.jar"
+filename = "JustEnoughServerlessRecipes-fabric-26.3-0.1.1.0.jar"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "afc4230e8529d011853cab6a8f56eff3177b24f0"
+hash = "1de622b08dad4e08fcf771cb61b1673681ffe659"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9047107
+file-id = 9738073
 project-id = 1507681
