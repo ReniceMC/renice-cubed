@@ -4,6 +4,10 @@
 
 Designed to improve the vanilla mc experience without turning it into a content-heavy gameplay overhaul. It is intended for players who want a smoother, clearer, and more configurable client while keeping compatibility with most worlds and servers.
 
+<p>
+  <a href="https://fabricmc.net/"><img src="https://cdn.jsdelivr.net/gh/intergrav/devins-badges@0a3449fd26bf1375d2c5c26f096c8f30aa358766/assets/cozy/supported/fabric_vector.svg" height="44" alt="Available for Fabric" /></a>
+</p>
+
 <br clear="left"/>
 
 [![WIKI](https://img.shields.io/badge/WIKI-222222?style=for-the-badge&logo=gitbook&logoColor=white&labelColor=000000)](https://renice-cubed.gitbook.io/wiki)
@@ -17,8 +21,4 @@ Designed to improve the vanilla mc experience without turning it into a content-
 <p>
   <a href="https://modrinth.com/modpack/renice-cubed"><img src="https://cdn.jsdelivr.net/gh/intergrav/devins-badges@0a3449fd26bf1375d2c5c26f096c8f30aa358766/assets/compact/available/modrinth_vector.svg" height="40" alt="Available on Modrinth" /></a>
   <a href="https://www.curseforge.com/minecraft/modpacks/renice-cubed"><img src="https://cdn.jsdelivr.net/gh/intergrav/devins-badges@0a3449fd26bf1375d2c5c26f096c8f30aa358766/assets/compact/available/curseforge_vector.svg" height="40" alt="Available on CurseForge" /></a>
-</p>
-
-<p>
-  <a href="https://fabricmc.net/"><img src="https://cdn.jsdelivr.net/gh/intergrav/devins-badges@0a3449fd26bf1375d2c5c26f096c8f30aa358766/assets/compact/supported/fabric_vector.svg" height="32" alt="Available for Fabric" /></a>
 </p>
