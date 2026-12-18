@@ -2,6 +2,88 @@
 
 Check out the [Updates and versions](https://renice-cubed.gitbook.io/wiki/updates-and-versions) page on our wiki!
 
+# (4.x.x)
+
+## 26.4.1
+
+### 4.0.0-alpha
+
+2026-12-18
+
+* Minecraft has been updated to 26.4.1.
+* options.txt has been migrated to Minecraft 26.4.1's format.
+* The Friends screen has been rebound to `J` to keep `O` available for InventoryHUD+.
+
+### Updated
+
+MODS
+
+* 3D Skin Layers
+* Accurate Block Placement Reborn
+* Animatica Refabricated
+* AppleSkin
+* BadOptimizations
+* Balm
+* Better Block Entities
+* Better Statistics Screen
+* Chat Heads
+* Cloth Config API
+* Clumps
+* Collective
+* Config Manager
+* Crafting Tweaks
+* Crash Assistant
+* Cubes Without Borders
+* Debugify
+* Dynamic FPS
+* Entity Culling
+* Entity Model Features
+* Entity Texture Features
+* Fabric API
+* Forge Config API Port
+* Full Brightness Toggle
+* ImmediatelyFast
+* InventoryHUD+
+* Iris Shaders
+* Ixeris
+* Jade
+* Just Enough Items
+* Just Enough Serverless Recipes
+* LambDynamicLights
+* Lithium
+* Main Menu Credits
+* MezzConfig
+* Mod Menu
+* ModernFix
+* More Culling
+* Reese's Sodium Options
+* Remove Reloading Screen
+* Renice Shot
+* Simple Voice Chat
+* Sodium
+* Sodium Extra
+* Sound Physics Remastered
+* Status Effect Bars
+* TCDCommons API
+* Xaero's Minimap
+* Xaero's World Map
+* YetAnotherConfigLib
+* Zoomify
+
+### Removed
+
+MODS
+
+* e4mc
+* Language Reload
+* Litematica
+* MaLiLib
+* MiniHUD
+* OptiGUI
+* Paginated Advancements & Custom Frames
+* Puzzle
+* Tweakeroo
+
 # (3.x.x)
 
 ## 26.3

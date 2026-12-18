@@ -1,0 +1,13 @@
+name = "Crafting Tweaks"
+filename = "craftingtweaks-fabric-26.4-26.4.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6eb51c5f9d97873095aa59688d0f80db53b97b29"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10145856
+project-id = 233071

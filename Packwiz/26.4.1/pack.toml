@@ -1,0 +1,13 @@
+name = "Renice Cubed"
+author = "Wechirok"
+version = "4.0.0-alpha"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "42980da69ba6dcc92e1bf8f3260528d22f95c6aa159add401d290657272b11a7"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.4.1"

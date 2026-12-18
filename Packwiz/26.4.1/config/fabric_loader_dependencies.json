@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "overrides": {
+    "chat_heads": {
+      "-depends": {
+        "minecraft": "26.4"
+      },
+      "+depends": {
+        "minecraft": "26.4.1"
+      }
+    },
+    "clumps": {
+      "-depends": {
+        "minecraft": "26.4"
+      },
+      "+depends": {
+        "minecraft": "26.4.1"
+      }
+    },
+    "debugify": {
+      "-depends": {
+        "minecraft": "26.4"
+      },
+      "+depends": {
+        "minecraft": "26.4.1"
+      }
+    },
+    "mezz_config": {
+      "-depends": {
+        "minecraft": "26.4"
+      },
+      "+depends": {
+        "minecraft": "26.4.1"
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+name = "Xaero's World Map"
+filename = "xaeroworldmap-fabric-26.4-1.47.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "dbfbf9ca28a9781edc015453199c0b75d066ba29"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10213644
+project-id = 317780
