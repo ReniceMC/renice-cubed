@@ -1,0 +1,13 @@
+name = "Jade 🔍"
+filename = "Jade-mc26.4-Fabric-26.4.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e75442ab5f17e204bdfde2ccf8ba74ca6ca27553"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10139971
+project-id = 324717

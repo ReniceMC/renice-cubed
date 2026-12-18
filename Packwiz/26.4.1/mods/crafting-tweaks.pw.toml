@@ -1,0 +1,13 @@
+name = "Crafting Tweaks"
+filename = "craftingtweaks-fabric-26.4-26.4.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DMu0oBKf/versions/aXeSSdN7/craftingtweaks-fabric-26.4-26.4.0.1.jar"
+hash-format = "sha512"
+hash = "3bbbee041d56d4ee2748d34ed265c1902fc9f3a5d1ad2739ca98ab6a297918953719b8949a9c39ef8c366451f7c2e2514cdd0850243df600c93a51c060560cc4"
+
+[update]
+[update.modrinth]
+mod-id = "DMu0oBKf"
+version = "aXeSSdN7"

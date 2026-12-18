@@ -1,0 +1,13 @@
+name = "Chat Heads"
+filename = "chat_heads-1.3.4-fabric-26.4.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "ab540fa9ec1ab5793879c028a0e25bef442b19b8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10174136
+project-id = 407206
