@@ -6,6 +6,33 @@ Check out the [Updates and versions](https://renice-cubed.gitbook.io/wiki/update
 
 ## 26.4.1
 
+### 4.1.0-alpha
+
+2026-12-24
+
+### Added
+
+MODS
+
+* OptiGUI
+
+### Updated
+
+MODS
+
+* Better Block Entities
+* Chat Heads
+* Clumps
+* Collective
+* Debugify
+* Entity Model Features
+* Entity Texture Features
+* Fabric API
+* Forge Config API Port
+* Just Enough Items
+* MezzConfig
+* Mod Menu
+
 ### 4.0.0-alpha
 
 2026-12-18
