@@ -6,6 +6,35 @@ Check out the [Updates and versions](https://renice-cubed.gitbook.io/wiki/update
 
 ## 26.4.1
 
+### 4.2.0-alpha
+
+2026-12-31
+
+### Added
+
+MODS
+
+* Paginated Advancements & Custom Frames
+* Puzzle
+
+### Updated
+
+MODS
+
+* Accurate Block Placement Reborn
+* Animatica Refabricated
+* BadOptimizations
+* Better Block Entities
+* Better Statistics Screen
+* Chat Heads
+* Collective
+* ImmediatelyFast
+* Mod Menu
+* ModernFix
+* Reese's Sodium Options
+* Xaero's Minimap
+* Xaero's World Map
+
 ### 4.1.0-alpha
 
 2026-12-24

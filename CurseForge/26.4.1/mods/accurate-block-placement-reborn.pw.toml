@@ -1,13 +1,13 @@
 name = "Accurate Block Placement Reborn"
-filename = "AccurateBlockPlacement-Reborn-1.4.11+mc-26.3-26.4.jar"
+filename = "AccurateBlockPlacement-Reborn-1.4.13+mc-26.3-26.4.jar"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "5ed804d770af2e4733c9e7538f9ea738dcce57d8"
+hash = "4aa3a821c5b9d1fcff46841291dc5cb87c4e0131"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10368298
+file-id = 10608141
 project-id = 886719

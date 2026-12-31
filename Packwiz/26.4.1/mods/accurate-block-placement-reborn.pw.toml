@@ -1,13 +1,13 @@
 name = "Accurate Block Placement Reborn"
-filename = "AccurateBlockPlacement-Reborn-1.4.11+mc-26.3-26.4.jar"
+filename = "AccurateBlockPlacement-Reborn-1.4.13+mc-26.3-26.4.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/kzwxhsjp/versions/aYoFUNfX/AccurateBlockPlacement-Reborn-1.4.11%2Bmc-26.3-26.4.jar"
+url = "https://cdn.modrinth.com/data/kzwxhsjp/versions/20H15kGf/AccurateBlockPlacement-Reborn-1.4.13%2Bmc-26.3-26.4.jar"
 hash-format = "sha512"
-hash = "e8287ea1d7a429f345482f6258189cfd3a54a28b317af6627a090baa81bde2b0ebf40b4d1a6a517374a9df5dd253f35b019630ac6e18d73c5197d4ce05cfd39d"
+hash = "bed8b823037e6cbec60e076ba299b1644ee55942700367207b9d15482d79b83a5c83e790921fa89a1d526bf2a2b12b235d695cbeccb529947eed99f8529969a9"
 
 [update]
 [update.modrinth]
 mod-id = "kzwxhsjp"
-version = "aYoFUNfX"
+version = "20H15kGf"
