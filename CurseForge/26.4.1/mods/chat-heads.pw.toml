@@ -1,13 +1,13 @@
 name = "Chat Heads"
-filename = "chat_heads-1.3.5-fabric-26.4.jar"
+filename = "chat_heads-1.3.8-fabric-26.4.jar"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "06cc62028202a2ea91ece49473e3f4d47e645991"
+hash = "34bcd3d641da6bd1de42a856483fc8d45c4732ab"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10406710
+file-id = 10686457
 project-id = 407206

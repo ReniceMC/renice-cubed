@@ -1,12 +1,12 @@
 name = "Renice Cubed"
 author = "Wechirok"
-version = "4.1.0-alpha"
+version = "4.2.0-alpha"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "84b46285981454f08898842480e4b065fc0a0d34231046a43cc0c5a26d38a74d"
+hash = "480de449ff2f8f67a7194b1a9e98cef806372bd9c1ef1efb9dcf57470a0bc4fc"
 
 [versions]
 fabric = "0.20.1"
